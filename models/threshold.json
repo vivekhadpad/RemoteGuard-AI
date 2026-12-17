@@ -1,0 +1,19 @@
+{
+  "classification_threshold": 0.555,
+  "optimization_objective": "Maximize validation fraudulent-class F1-score",
+  "validation_metrics_at_threshold": {
+    "threshold": 0.555,
+    "precision": 0.9565,
+    "recall": 0.8333,
+    "f1_score": 0.8907,
+    "accuracy": 0.9895
+  },
+  "default_0_5_validation_metrics": {
+    "threshold": 0.5,
+    "precision": 0.9244,
+    "recall": 0.8333,
+    "f1_score": 0.8765,
+    "accuracy": 0.988
+  },
+  "calibration_method": "sigmoid (Platt scaling on held-out validation split)"
+}

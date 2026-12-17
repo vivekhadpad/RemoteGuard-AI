@@ -1,0 +1,43 @@
+{
+  "project": "RemoteGuard AI",
+  "primary_model": "LinearSVC (class_weight='balanced', C=1.0, max_iter=10000)",
+  "calibration": "CalibratedClassifierCV(FrozenEstimator(LinearSVC), method='sigmoid')",
+  "classification_threshold": 0.555,
+  "sklearn_version": "1.9.0",
+  "random_state": 42,
+  "dataset_splits": {
+    "total_records": 17880,
+    "train_records": 12595,
+    "train_legitimate": 11997,
+    "train_fraudulent": 598,
+    "validation_records": 2579,
+    "validation_legitimate": 2447,
+    "validation_fraudulent": 132,
+    "test_records": 2706,
+    "test_legitimate": 2570,
+    "test_fraudulent": 136
+  },
+  "feature_dimensions": {
+    "word_tfidf_features": 25000,
+    "char_tfidf_features": 20000,
+    "structured_features": 9,
+    "structured_feature_names": [
+      "has_company_logo",
+      "has_questions",
+      "telecommuting",
+      "has_salary",
+      "has_requirements",
+      "desc_length",
+      "has_suspicious_contact",
+      "has_fee_pattern",
+      "has_urgency_pattern"
+    ],
+    "total_hybrid_features": 45009
+  },
+  "timings_sec": {
+    "feature_extraction": 73.164,
+    "linear_svm_training": 13.983,
+    "calibration_and_thresholding": 1.142,
+    "test_prediction_total": 0.0627
+  }
+}
