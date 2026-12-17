@@ -73,7 +73,7 @@ def _add_header(slide: Any, title: str, slide_num: int, total: int = 14) -> None
     fp = ftf.paragraphs[0]
     fp.alignment = PP_ALIGN.RIGHT
     fr = fp.add_run()
-    fr.text = f"RemoteGuard AI | M.Tech Data Science Mini-Project | Slide {slide_num} of {total}"
+    fr.text = f"RemoteGuard AI | M.Tech Data Science | Slide {slide_num} of {total}"
     fr.font.name = "Calibri"
     fr.font.size = Pt(10)
     fr.font.color.rgb = MUTED_TEXT
@@ -198,21 +198,20 @@ def build_presentation() -> tuple[Path, Path]:
         2.55,
         11.7,
         3.9,
-        "Individual M.Tech Data Science Mini-Project",
+        "M.Tech Data Science — Data Mining and Pattern Recognition",
         [
-            "Subject: Data Mining and Pattern Recognition",
-            "Submitted By: [Student Name]  |  Roll / ID: [Student ID]",
+            "Author: [Student Name]  |  Roll / ID: [Student ID]",
             "Department & University: [Department of Data Science], [University Name]",
-            "Submission Deadline: 21 December 2026",
             "Core Stack: Python, Scikit-learn (Word & Char TF-IDF, MaxAbsScaler, LinearSVC, Sigmoid Calibration), Streamlit",
+            "Source Code: https://github.com/vivekhadpad/RemoteGuard-AI",
         ],
         font_size=16,
     )
     sc1 = (
-        "Good morning everyone. Today I am presenting my individual M.Tech Data Science mini-project titled "
-        "RemoteGuard AI, developed for the subject Data Mining and Pattern Recognition. The goal of this project "
-        "is to detect fraudulent job advertisements using traditional, interpretable machine learning—specifically "
-        "hybrid TF-IDF text features, nine domain-engineered recruitment indicators, and a sigmoid-calibrated Linear SVM."
+        "Good morning everyone. Today I am presenting RemoteGuard AI, a machine-learning system I built for "
+        "Data Mining and Pattern Recognition. The goal of this work is to detect fraudulent job advertisements using "
+        "traditional, interpretable machine learning—combining hybrid TF-IDF text features, nine domain-engineered "
+        "recruitment indicators, and a sigmoid-calibrated Linear SVM."
     )
     _add_notes(s1, sc1)
     scripts.append((1, "Title", sc1))
@@ -324,19 +323,19 @@ def build_presentation() -> tuple[Path, Path]:
         1.25,
         12.0,
         5.4,
-        "Six Measurable Objectives",
+        "What I Designed and Implemented",
         [
-            "1. Perform thorough EDA and leakage-free preprocessing on the authentic EMSCAD dataset (17,880 records).",
-            "2. Engineer a hybrid sparse feature matrix combining Word TF-IDF, Character TF-IDF, and 9 domain structured features.",
-            "3. Train and compare Majority Baseline, Logistic Regression, Random Forest, and Primary LinearSVC on an identical held-out test set.",
-            "4. Apply validation-set sigmoid calibration (Platt scaling) and optimize the classification threshold for fraudulent-class F1.",
-            "5. Build an independent 9-category fraud rule engine that warns users without overriding ML predictions.",
-            "6. Deliver a complete Streamlit screening web app with single-ad analysis, batch CSV screening, and PDF/CSV reports.",
+            "1. Validated, cleaned, and explored the authentic EMSCAD dataset (17,880 records) with 10 diagnostic EDA visualizations.",
+            "2. Engineered a hybrid sparse feature matrix combining Word TF-IDF, Character TF-IDF, and 9 domain structured features.",
+            "3. Trained and compared Majority Baseline, Logistic Regression, Random Forest, and Primary LinearSVC on an identical held-out test set.",
+            "4. Applied validation-set sigmoid calibration (Platt scaling) and optimized the classification threshold for fraudulent-class F1.",
+            "5. Built an independent 9-category fraud rule engine that warns users without overriding ML predictions.",
+            "6. Delivered a complete Streamlit screening web app with single-ad analysis, batch CSV screening, and PDF/CSV reports.",
         ],
         font_size=15,
     )
     sc4 = (
-        "Our project fulfills six concrete objectives: analyzing and cleaning the real EMSCAD dataset, engineering a hybrid "
+        "In this project, I completed six core objectives: analyzing and cleaning the real EMSCAD dataset, engineering a hybrid "
         "word, character, and structured feature pipeline, benchmarking Linear SVM against three traditional baselines, "
         "calibrating probabilities and tuning the threshold strictly on validation data, adding an independent rule engine, "
         "and deploying everything in a Streamlit web application."
@@ -452,9 +451,9 @@ def build_presentation() -> tuple[Path, Path]:
     )
     _add_image_fit(s7, ROOT_DIR / "reports" / "figures" / "01_class_distribution.png", 6.55, 1.35, 6.1, 5.1)
     sc7 = (
-        "We use the authentic Employment Scam Aegean Dataset containing 17,880 real job postings and 18 columns. "
-        "Only 866 postings are fraudulent, giving a 19.65 to 1 imbalance ratio. We also identified significant missingness "
-        "in salary range and company profile, as well as 281 content-duplicate postings which we grouped during splitting "
+        "I used the authentic Employment Scam Aegean Dataset containing 17,880 real job postings and 18 columns. "
+        "Only 866 postings are fraudulent, giving a 19.65 to 1 imbalance ratio. I also identified significant missingness "
+        "in salary range and company profile, as well as 281 content-duplicate postings which I grouped during splitting "
         "to guarantee zero data leakage."
     )
     _add_notes(s7, sc7)
@@ -481,8 +480,8 @@ def build_presentation() -> tuple[Path, Path]:
     )
     _add_image_fit(s8, ROOT_DIR / "reports" / "figures" / "10_fraudulent_characteristics.png", 6.75, 1.35, 5.95, 5.1)
     sc8 = (
-        "Identical preprocessing runs during both training and inference. We combine five text fields, strip HTML while "
-        "keeping currency and email tokens, and fuse 25,000 word TF-IDF features, 20,000 character TF-IDF features, and "
+        "I implemented identical preprocessing for both training and inference. I combined five text fields, stripped HTML while "
+        "keeping currency and email tokens, and fused 25,000 word TF-IDF features, 20,000 character TF-IDF features, and "
         "nine MaxAbs-scaled structured features. As shown in the chart, fraudulent listings show notably lower logo presence "
         "and higher fee and urgency indicators."
     )
@@ -511,9 +510,9 @@ def build_presentation() -> tuple[Path, Path]:
     )
     _add_image_fit(s9, ROOT_DIR / "reports" / "figures" / "ml_workflow.png", 6.3, 1.35, 6.4, 5.1)
     sc9 = (
-        "To eliminate data leakage, all vectorizers and scalers are fit strictly on the 70 percent training split. "
-        "We train a balanced LinearSVC classifier, then fit sigmoid probability calibration on the 15 percent validation "
-        "split. Sweeping candidate thresholds on validation selects 0.5550 to maximize fraudulent-class F1-score, leaving "
+        "To eliminate data leakage, I fit all vectorizers and scalers strictly on the 70 percent training split. "
+        "I trained a balanced LinearSVC classifier, then fit sigmoid probability calibration on the 15 percent validation "
+        "split. Sweeping candidate thresholds on validation selected 0.5550 to maximize fraudulent-class F1-score, leaving "
         "the 15 percent test set completely untouched until final evaluation."
     )
     _add_notes(s9, sc9)
@@ -603,7 +602,7 @@ def build_presentation() -> tuple[Path, Path]:
     sc12 = (
         f"On the untouched 2,706-record test set, the Majority Baseline scores 0.0000 F1 despite 94.97% accuracy. "
         f"Random Forest reaches 0.7644 F1 and Logistic Regression reaches 0.8286 F1 with 28 false positives. "
-        f"Our proposed Hybrid Linear SVM achieves 98.82% accuracy, 97.27% precision, 78.68% recall, 86.99% F1-score, "
+        f"My proposed Hybrid Linear SVM achieves 98.82% accuracy, 97.27% precision, 78.68% recall, 86.99% F1-score, "
         f"and 0.9367 PR-AUC—reducing false positives to just 3 while detecting 107 of 136 scams."
     )
     _add_notes(s12, sc12)
@@ -644,9 +643,9 @@ def build_presentation() -> tuple[Path, Path]:
         font_size=14,
     )
     sc13 = (
-        "In conclusion, RemoteGuard AI proves that well-engineered traditional machine learning delivers strong "
+        "In conclusion, RemoteGuard AI shows that well-engineered traditional machine learning delivers strong "
         "precision, calibrated probabilities, and fast inference for employment fraud screening. In future work, "
-        "we plan to integrate live domain-age checks, multilingual corpora, and periodic drift monitoring."
+        "I plan to integrate live domain-age checks, multilingual corpora, and periodic drift monitoring."
     )
     _add_notes(s13, sc13)
     scripts.append((13, "Conclusion and Future Scope", sc13))

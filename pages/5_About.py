@@ -24,7 +24,7 @@ init_session_state()
 
 render_page_header(
     "About RemoteGuard AI",
-    "Individual M.Tech Data Science Mini-Project — Subject: Data Mining and Pattern Recognition.",
+    "M.Tech Data Science Research Project — Data Mining and Pattern Recognition.",
 )
 
 col1, col2 = st.columns(2)

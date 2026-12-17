@@ -158,9 +158,9 @@ def _build_content(metrics: Dict[str, Any]) -> Dict[str, Any]:
     return {
         "title": "RemoteGuard AI: Machine Learning-Based Detection of Fraudulent Job Advertisements Using Hybrid TF-IDF, Structured Features, and Calibrated Linear SVM",
         "author_lines": [
-            "[Student Name] (Individual M.Tech Data Science Mini-Project)",
+            "[Student Name], M.Tech Data Science",
             "[Department of Data Science / Computer Science], [University / Institute Name]",
-            "Subject: Data Mining and Pattern Recognition | Email: [student.email@university.edu]",
+            "Data Mining and Pattern Recognition | Email: [student.email@university.edu]",
         ],
         "abstract": (
             "The expansion of remote hiring and online recruitment portals has increased job seekers' exposure to "
@@ -171,7 +171,7 @@ def _build_content(metrics: Dict[str, Any]) -> Dict[str, Any]:
             "system built strictly on traditional machine learning and interpretable domain engineering without deep "
             "learning or generative models. Evaluated on the Employment Scam Aegean Dataset (EMSCAD) comprising "
             f"{ds['total_records']:,} job postings ({ds['legitimate_records']:,} legitimate and {ds['fraudulent_records']:,} "
-            f"fraudulent; {ds['fraud_percentage']}% positive rate), our methodology prevents data leakage through "
+            f"fraudulent; {ds['fraud_percentage']}% positive rate), the proposed methodology prevents data leakage through "
             "content-hash grouped stratified splitting (70% training, 15% validation, 15% testing). A sparse hybrid "
             f"representation fuses word-level TF-IDF unigrams and bigrams ({feats['word_tfidf_features']:,} features), "
             f"character-level TF-IDF n-grams ({feats['char_tfidf_features']:,} features), and nine MaxAbs-scaled "
@@ -206,7 +206,7 @@ def _build_content(metrics: Dict[str, Any]) -> Dict[str, Any]:
                     "detecting zero scams. Effective recruitment-security tools must therefore prioritize precision-recall "
                     "trade-offs, fraudulent-class F1-score, calibrated probability estimates, and transparent risk "
                     "explanations.",
-                    "To address these requirements, this individual M.Tech mini-project introduces RemoteGuard AI, an "
+                    "To address these requirements, this study presents RemoteGuard AI, an "
                     "end-to-end machine-learning web platform built exclusively with classical NLP and pattern recognition "
                     "techniques. Rather than deploying opaque deep-learning architectures or external generative APIs, the "
                     "system integrates dual-granularity TF-IDF representations, nine domain-engineered recruitment features, "

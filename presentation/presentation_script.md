@@ -4,7 +4,7 @@ Use this script alongside `RemoteGuard_AI_Presentation.pptx` (speaker notes are 
 
 ## Slide 1: Title
 
-Good morning everyone. Today I am presenting my individual M.Tech Data Science mini-project titled RemoteGuard AI, developed for the subject Data Mining and Pattern Recognition. The goal of this project is to detect fraudulent job advertisements using traditional, interpretable machine learning—specifically hybrid TF-IDF text features, nine domain-engineered recruitment indicators, and a sigmoid-calibrated Linear SVM.
+Good morning everyone. Today I am presenting RemoteGuard AI, a machine-learning system I built for Data Mining and Pattern Recognition. The goal of this work is to detect fraudulent job advertisements using traditional, interpretable machine learning—combining hybrid TF-IDF text features, nine domain-engineered recruitment indicators, and a sigmoid-calibrated Linear SVM.
 
 ## Slide 2: Introduction
 
@@ -16,7 +16,7 @@ The core problem is classifying job advertisements under severe class imbalance,
 
 ## Slide 4: Objectives
 
-Our project fulfills six concrete objectives: analyzing and cleaning the real EMSCAD dataset, engineering a hybrid word, character, and structured feature pipeline, benchmarking Linear SVM against three traditional baselines, calibrating probabilities and tuning the threshold strictly on validation data, adding an independent rule engine, and deploying everything in a Streamlit web application.
+In this project, I completed six core objectives: analyzing and cleaning the real EMSCAD dataset, engineering a hybrid word, character, and structured feature pipeline, benchmarking Linear SVM against three traditional baselines, calibrating probabilities and tuning the threshold strictly on validation data, adding an independent rule engine, and deploying everything in a Streamlit web application.
 
 ## Slide 5: Existing System
 
@@ -28,15 +28,15 @@ RemoteGuard AI separates statistical prediction from rule-based auditing. First,
 
 ## Slide 7: Dataset Description
 
-We use the authentic Employment Scam Aegean Dataset containing 17,880 real job postings and 18 columns. Only 866 postings are fraudulent, giving a 19.65 to 1 imbalance ratio. We also identified significant missingness in salary range and company profile, as well as 281 content-duplicate postings which we grouped during splitting to guarantee zero data leakage.
+I used the authentic Employment Scam Aegean Dataset containing 17,880 real job postings and 18 columns. Only 866 postings are fraudulent, giving a 19.65 to 1 imbalance ratio. I also identified significant missingness in salary range and company profile, as well as 281 content-duplicate postings which I grouped during splitting to guarantee zero data leakage.
 
 ## Slide 8: Preprocessing and Feature Engineering
 
-Identical preprocessing runs during both training and inference. We combine five text fields, strip HTML while keeping currency and email tokens, and fuse 25,000 word TF-IDF features, 20,000 character TF-IDF features, and nine MaxAbs-scaled structured features. As shown in the chart, fraudulent listings show notably lower logo presence and higher fee and urgency indicators.
+I implemented identical preprocessing for both training and inference. I combined five text fields, stripped HTML while keeping currency and email tokens, and fused 25,000 word TF-IDF features, 20,000 character TF-IDF features, and nine MaxAbs-scaled structured features. As shown in the chart, fraudulent listings show notably lower logo presence and higher fee and urgency indicators.
 
 ## Slide 9: Machine Learning Methodology
 
-To eliminate data leakage, all vectorizers and scalers are fit strictly on the 70 percent training split. We train a balanced LinearSVC classifier, then fit sigmoid probability calibration on the 15 percent validation split. Sweeping candidate thresholds on validation selects 0.5550 to maximize fraudulent-class F1-score, leaving the 15 percent test set completely untouched until final evaluation.
+To eliminate data leakage, I fit all vectorizers and scalers strictly on the 70 percent training split. I trained a balanced LinearSVC classifier, then fit sigmoid probability calibration on the 15 percent validation split. Sweeping candidate thresholds on validation selected 0.5550 to maximize fraudulent-class F1-score, leaving the 15 percent test set completely untouched until final evaluation.
 
 ## Slide 10: System Architecture
 
@@ -48,11 +48,11 @@ These are live screenshots captured directly from the running RemoteGuard AI Str
 
 ## Slide 12: Experimental Results
 
-On the untouched 2,706-record test set, the Majority Baseline scores 0.0000 F1 despite 94.97% accuracy. Random Forest reaches 0.7644 F1 and Logistic Regression reaches 0.8286 F1 with 28 false positives. Our proposed Hybrid Linear SVM achieves 98.82% accuracy, 97.27% precision, 78.68% recall, 86.99% F1-score, and 0.9367 PR-AUC—reducing false positives to just 3 while detecting 107 of 136 scams.
+On the untouched 2,706-record test set, the Majority Baseline scores 0.0000 F1 despite 94.97% accuracy. Random Forest reaches 0.7644 F1 and Logistic Regression reaches 0.8286 F1 with 28 false positives. My proposed Hybrid Linear SVM achieves 98.82% accuracy, 97.27% precision, 78.68% recall, 86.99% F1-score, and 0.9367 PR-AUC—reducing false positives to just 3 while detecting 107 of 136 scams.
 
 ## Slide 13: Conclusion and Future Scope
 
-In conclusion, RemoteGuard AI proves that well-engineered traditional machine learning delivers strong precision, calibrated probabilities, and fast inference for employment fraud screening. In future work, we plan to integrate live domain-age checks, multilingual corpora, and periodic drift monitoring.
+In conclusion, RemoteGuard AI shows that well-engineered traditional machine learning delivers strong precision, calibrated probabilities, and fast inference for employment fraud screening. In future work, I plan to integrate live domain-age checks, multilingual corpora, and periodic drift monitoring.
 
 ## Slide 14: References
 
