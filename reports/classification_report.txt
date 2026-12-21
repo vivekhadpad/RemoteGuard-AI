@@ -1,0 +1,12 @@
+RemoteGuard AI - Calibrated Linear SVM Classification Report (Test Set)
+========================================================================
+
+                precision    recall  f1-score   support
+
+Legitimate (0)     0.9769    0.9560    0.9664      2570
+Fraudulent (1)     0.4084    0.5735    0.4771       136
+
+      accuracy                         0.9368      2706
+     macro avg     0.6927    0.7648    0.7217      2706
+  weighted avg     0.9484    0.9368    0.9418      2706
+

@@ -1,0 +1,190 @@
+/* RemoteGuard AI - Enterprise Recruitment Security Theme */
+
+:root {
+    --rg-bg: #101827;
+    --rg-surface: #172338;
+    --rg-surface-elevated: #1D2D47;
+    --rg-border: #2A3C5C;
+    --rg-primary: #4F83CC;
+    --rg-success: #299D70;
+    --rg-warning: #D69A35;
+    --rg-danger: #D9534F;
+    --rg-text: #F1F5F9;
+    --rg-muted: #94A3B8;
+}
+
+.stApp {
+    background-color: var(--rg-bg);
+    color: var(--rg-text);
+}
+
+/* Main container spacing */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+    max-width: 1220px;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #0C1320;
+    border-right: 1px solid var(--rg-border);
+}
+
+/* Typography hierarchy */
+h1, h2, h3, h4 {
+    color: var(--rg-text) !important;
+    letter-spacing: -0.015em;
+}
+
+.rg-page-header {
+    background-color: var(--rg-surface);
+    border: 1px solid var(--rg-border);
+    border-left: 4px solid var(--rg-primary);
+    border-radius: 8px;
+    padding: 1.25rem 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.rg-page-title {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--rg-text);
+    margin: 0 0 0.3rem 0;
+}
+
+.rg-page-subtitle {
+    font-size: 0.95rem;
+    color: var(--rg-muted);
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Cards */
+.rg-card {
+    background-color: var(--rg-surface);
+    border: 1px solid var(--rg-border);
+    border-radius: 8px;
+    padding: 1.15rem 1.25rem;
+    margin-bottom: 1rem;
+}
+
+.rg-card-title {
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--rg-muted);
+    margin-bottom: 0.45rem;
+}
+
+.rg-card-value {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--rg-text);
+    margin: 0;
+}
+
+.rg-card-note {
+    font-size: 0.84rem;
+    color: var(--rg-muted);
+    margin-top: 0.35rem;
+}
+
+/* Status / Risk Badges */
+.rg-badge {
+    display: inline-block;
+    padding: 0.28rem 0.72rem;
+    border-radius: 5px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.rg-badge-low {
+    background-color: rgba(41, 157, 112, 0.16);
+    color: #5CD6A4;
+    border: 1px solid rgba(41, 157, 112, 0.45);
+}
+
+.rg-badge-moderate {
+    background-color: rgba(214, 154, 53, 0.16);
+    color: #F2BE63;
+    border: 1px solid rgba(214, 154, 53, 0.45);
+}
+
+.rg-badge-high {
+    background-color: rgba(217, 83, 79, 0.18);
+    color: #F28B88;
+    border: 1px solid rgba(217, 83, 79, 0.5);
+}
+
+.rg-badge-primary {
+    background-color: rgba(79, 131, 204, 0.18);
+    color: #93BDF7;
+    border: 1px solid rgba(79, 131, 204, 0.45);
+}
+
+/* Warning item block */
+.rg-warning-item {
+    background-color: var(--rg-surface-elevated);
+    border: 1px solid var(--rg-border);
+    border-left: 4px solid var(--rg-warning);
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.75rem;
+}
+
+.rg-warning-item.severity-High {
+    border-left-color: var(--rg-danger);
+}
+
+.rg-warning-item.severity-Moderate {
+    border-left-color: var(--rg-warning);
+}
+
+.rg-warning-item.severity-Low {
+    border-left-color: var(--rg-primary);
+}
+
+/* Disclaimer box */
+.rg-disclaimer {
+    background-color: rgba(79, 131, 204, 0.08);
+    border: 1px solid rgba(79, 131, 204, 0.35);
+    border-radius: 6px;
+    padding: 0.85rem 1rem;
+    font-size: 0.88rem;
+    color: #CBD5E1;
+    line-height: 1.5;
+}
+
+/* Workflow step pills */
+.rg-step-box {
+    background-color: var(--rg-surface);
+    border: 1px solid var(--rg-border);
+    border-radius: 8px;
+    padding: 1rem;
+    height: 100%;
+}
+
+.rg-step-num {
+    font-size: 0.78rem;
+    font-weight: 700;
+    color: var(--rg-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+/* Primary action button polish */
+.stButton > button[kind="primary"] {
+    background-color: var(--rg-primary);
+    border: 1px solid #6395DB;
+    color: #FFFFFF;
+    font-weight: 600;
+    border-radius: 6px;
+}
+
+.stButton > button[kind="primary"]:hover {
+    background-color: #3D70B8;
+    border-color: #7BA9E6;
+}

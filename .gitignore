@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large dataset (exclude raw CSV from GitHub; document download instructions)
+dataset/*.csv
+Dataset/*.csv
+!dataset/.gitkeep
+
+# Optional logs / temp
+*.log
+temp/
